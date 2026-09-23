@@ -46,7 +46,7 @@ The `template.yaml` file can be broken into 3 main parts:
  a. Any of the variables specified in the ProjectManager initialisation can be specified in the `structure` list.
  b. The order in which items are listed will define the order of their creation in the directory hierarchy.
  
-2. The `sep` item. use `sep: "\"`to specify elements as separate directories:  
+2. The `sep` item. use `sep: "/"`to specify elements as separate directories:  
        `<root>/organisationName/project/site/platform `  
      or any other string e.g. `sep: "_"` to concatenate all elements into a single directory name:  
        `<root>/organisationName_project_site_platform `
